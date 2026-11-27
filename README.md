@@ -1,2 +1,3 @@
-# Week4
-Week4 GameProg
+# Project Noia
+Game Programming 2 Finals
+Theme: "Your Mind Hates You"
