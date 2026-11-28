@@ -1,3 +1,4 @@
 # Project Noia
 Game Programming 2 Finals
-Theme: "Your Mind Hates You"
+Theme: "___ Mind Hates You"
+Genre: Horror
