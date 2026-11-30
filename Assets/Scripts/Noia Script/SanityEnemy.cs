@@ -1,5 +1,3 @@
-
-using Unity.Jobs;
 using UnityEngine;
 
 public class SanityEnemy : MonoBehaviour
@@ -18,7 +16,7 @@ public class SanityEnemy : MonoBehaviour
 	private void Start()
 	{
 		if (playerSanity == null)
-			//playerSanity = FindFirstObjectByType<PlayerSanity>();
+			playerSanity = FindAnyObjectByType<PlayerSanity>();
 
 		if (playerSanity != null)
 		{
