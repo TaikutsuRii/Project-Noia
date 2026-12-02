@@ -31,9 +31,17 @@ public class GameEndManager : MonoBehaviour
 	[SerializeField] private string mainMenuSceneName = "MainMenu";
 	[SerializeField] private float goodnightFadeTime = 3f;
 
+	[Header("Polish")]
+	[SerializeField] private RectTransform gameOverTitle;
+	[SerializeField] private RectTransform gameOverRetryRect;
+	[SerializeField] private CanvasGroup sceneFadeOverlay;   // full-screen black, alpha 0, inactive
+	private bool loading;
+
 	private bool ended;
 
 	public bool HasEnded => ended;
+
+	private static string FormatTime(int seconds) => $"{seconds / 60:00}:{seconds % 60:00}";
 
 	private void Awake()
 	{
@@ -85,14 +93,25 @@ public class GameEndManager : MonoBehaviour
 
 			gameOverContent.DOFade(1f, gameOverFadeTime)
 				.SetDelay(gameOverFadeDelay)
+				.SetUpdate(true)
+				.SetLink(gameOverContent.gameObject)
 				.OnComplete(() =>
 				{
 					gameOverContent.interactable = true;
 					gameOverContent.blocksRaycasts = true;
+					if (gameOverRetryRect != null)
+						gameOverRetryRect.DOPunchScale(Vector3.one * 0.12f, 0.4f, 6, 0.5f)
+							.SetUpdate(true).SetLink(gameOverRetryRect.gameObject);
 				});
 		}
 
-		ShowCursor();
+		// Title slowly creeps in from slightly too big
+		if (gameOverTitle != null)
+		{
+			gameOverTitle.localScale = Vector3.one * 1.3f;
+			gameOverTitle.DOScale(1f, gameOverFadeTime + gameOverFadeDelay)
+				.SetEase(Ease.OutCubic).SetUpdate(true).SetLink(gameOverTitle.gameObject);
+		}
 	}
 
 	// ---------- Goodnight ----------
@@ -107,11 +126,20 @@ public class GameEndManager : MonoBehaviour
 		FreezeWorld();
 		if (gameTimer != null) gameTimer.StopTimer(); // also removes the timer's sanity drain
 
+		int total = Mathf.CeilToInt(timeLeft);
+
 		if (timeLeftText != null)
 		{
-			int total = Mathf.CeilToInt(timeLeft);
-			timeLeftText.text = string.Format(timeLeftFormat, $"{total / 60:00}:{total % 60:00}");
+			timeLeftText.text = string.Format(timeLeftFormat, FormatTime(0));
+			DOVirtual.Float(0f, total, 1.5f, v =>
+			{
+				timeLeftText.text = string.Format(timeLeftFormat, FormatTime(Mathf.RoundToInt(v)));
+			})
+				.SetDelay(goodnightFadeTime * 0.6f)
+				.SetEase(Ease.OutCubic)
+				.SetLink(timeLeftText.gameObject);
 		}
+
 
 		// Slow fade into the goodnight screen
 		if (goodnightGroup != null)
@@ -163,13 +191,22 @@ public class GameEndManager : MonoBehaviour
 		Cursor.lockState = CursorLockMode.None;
 	}
 
-	public void Retry()
-	{
-		SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-	}
+	public void Retry() =>
+	FadeAndLoad(() => SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex));
 
-	public void GoToMainMenu()
+	public void GoToMainMenu() =>
+		FadeAndLoad(() => SceneManager.LoadScene(mainMenuSceneName));
+
+	private void FadeAndLoad(System.Action load)
 	{
-		SceneManager.LoadScene(mainMenuSceneName);
+		if (loading) return;
+		loading = true;
+
+		if (sceneFadeOverlay == null) { load(); return; }
+
+		sceneFadeOverlay.gameObject.SetActive(true);
+		sceneFadeOverlay.alpha = 0f;
+		sceneFadeOverlay.blocksRaycasts = true;
+		sceneFadeOverlay.DOFade(1f, 0.5f).SetUpdate(true).OnComplete(() => load());
 	}
 }
