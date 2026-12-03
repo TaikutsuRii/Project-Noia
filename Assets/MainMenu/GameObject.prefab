@@ -55,3 +55,9 @@ MonoBehaviour:
   resolutionDropdown: {fileID: 0}
   backButton: {fileID: 0}
   creditsBackButton: {fileID: 0}
+  irisMask: {fileID: 0}
+  irisSize: 2400
+  irisOpenTime: 1.2
+  irisCloseTime: 0.8
+  titleText: {fileID: 0}
+  buttonStagger: 0.1
