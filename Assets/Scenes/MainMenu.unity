@@ -246,6 +246,11 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!224 &931931024 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 3582044570903018414, guid: 18df856c0a966fb4f96e1c04e78d395a, type: 3}
+  m_PrefabInstance: {fileID: 8437908266789446542}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1174243661
 GameObject:
   m_ObjectHideFlags: 0
@@ -360,6 +365,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+--- !u!114 &1483627600 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6799880877002638223, guid: 18df856c0a966fb4f96e1c04e78d395a, type: 3}
+  m_PrefabInstance: {fileID: 8437908266789446542}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!114 &1038930730931158769 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4952494210559566406, guid: 18df856c0a966fb4f96e1c04e78d395a, type: 3}
@@ -714,9 +730,17 @@ PrefabInstance:
       value: GameObject
       objectReference: {fileID: 0}
     - target: {fileID: 9108083166975372751, guid: 868e7312b90224648989c990b2305eb6, type: 3}
+      propertyPath: irisMask
+      value: 
+      objectReference: {fileID: 931931024}
+    - target: {fileID: 9108083166975372751, guid: 868e7312b90224648989c990b2305eb6, type: 3}
       propertyPath: mainPanel
       value: 
       objectReference: {fileID: 6106199022529184417}
+    - target: {fileID: 9108083166975372751, guid: 868e7312b90224648989c990b2305eb6, type: 3}
+      propertyPath: titleText
+      value: 
+      objectReference: {fileID: 1483627600}
     - target: {fileID: 9108083166975372751, guid: 868e7312b90224648989c990b2305eb6, type: 3}
       propertyPath: backButton
       value: 
