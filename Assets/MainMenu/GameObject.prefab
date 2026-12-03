@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &468238581503689579
+--- !u!1 &5329986903757693906
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,8 +8,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 2664263972041695696}
-  - component: {fileID: 273419866938120354}
+  - component: {fileID: 4758921399457938319}
+  - component: {fileID: 9108083166975372751}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
@@ -17,13 +17,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &2664263972041695696
+--- !u!4 &4758921399457938319
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 468238581503689579}
+  m_GameObject: {fileID: 5329986903757693906}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 3715.2686, y: -0.00001, z: 1735.1039}
@@ -32,13 +32,13 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &273419866938120354
+--- !u!114 &9108083166975372751
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 468238581503689579}
+  m_GameObject: {fileID: 5329986903757693906}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cf32a345358de8d4da0d3ff74e80d437, type: 3}
@@ -47,14 +47,11 @@ MonoBehaviour:
   gameSceneName: CurrentScene
   mainPanel: {fileID: 0}
   settingsPanel: {fileID: 0}
+  creditsPanel: {fileID: 0}
   playButton: {fileID: 0}
   settingsButton: {fileID: 0}
+  creditsButton: {fileID: 0}
   quitButton: {fileID: 0}
   resolutionDropdown: {fileID: 0}
   backButton: {fileID: 0}
-  irisMask: {fileID: 0}
-  irisSize: 2400
-  irisOpenTime: 1.2
-  irisCloseTime: 0.8
-  titleText: {fileID: 0}
-  buttonStagger: 0.1
+  creditsBackButton: {fileID: 0}

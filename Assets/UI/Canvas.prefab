@@ -187,6 +187,7 @@ GameObject:
   - component: {fileID: 1321728898312533812}
   - component: {fileID: 1294967921356828925}
   - component: {fileID: 922306797892966239}
+  - component: {fileID: 3597767775850528446}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -296,6 +297,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &3597767775850528446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 634535990658230769}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 100fc35b8298be5499508312ca163b0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonFeedback
+  hoverScale: 1.08
+  pressScale: 0.94
+  label: {fileID: 2508793071145519305}
+  hoverColor: {r: 0.8980392, g: 0.8980392, b: 0.8980392, a: 1}
 --- !u!1 &764730164560525965
 GameObject:
   m_ObjectHideFlags: 0
@@ -308,6 +325,7 @@ GameObject:
   - component: {fileID: 48414801152434187}
   - component: {fileID: 9169512283474693074}
   - component: {fileID: 1500745792086056305}
+  - component: {fileID: 8971067240476621856}
   m_Layer: 5
   m_Name: Resume
   m_TagString: Untagged
@@ -417,6 +435,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &8971067240476621856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 764730164560525965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 100fc35b8298be5499508312ca163b0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonFeedback
+  hoverScale: 1.08
+  pressScale: 0.94
+  label: {fileID: 6331144030149337443}
+  hoverColor: {r: 0.8980392, g: 0.8980392, b: 0.8980392, a: 1}
 --- !u!1 &809274255946397885
 GameObject:
   m_ObjectHideFlags: 0
@@ -518,6 +552,7 @@ GameObject:
   - component: {fileID: 4080526913885689036}
   - component: {fileID: 3146608724222149575}
   - component: {fileID: 3025034357256392959}
+  - component: {fileID: 4886759643331229900}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -627,6 +662,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &4886759643331229900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 868263482820974388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 100fc35b8298be5499508312ca163b0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonFeedback
+  hoverScale: 1.08
+  pressScale: 0.94
+  label: {fileID: 1993911104436612660}
+  hoverColor: {r: 0.8980392, g: 0.8980392, b: 0.8980392, a: 1}
 --- !u!1 &1617584434905627770
 GameObject:
   m_ObjectHideFlags: 0
@@ -879,7 +930,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 0.1.1
+  m_text: 0.1.2
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2340,6 +2391,7 @@ GameObject:
   - component: {fileID: 1947568682702927508}
   - component: {fileID: 2437799932356173144}
   - component: {fileID: 8868050575586522787}
+  - component: {fileID: 1569553896380172318}
   m_Layer: 5
   m_Name: Main Menu
   m_TagString: Untagged
@@ -2449,6 +2501,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1569553896380172318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6067968817146244117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 100fc35b8298be5499508312ca163b0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonFeedback
+  hoverScale: 1.08
+  pressScale: 0.94
+  label: {fileID: 4454029763731845645}
+  hoverColor: {r: 0.8980392, g: 0.8980392, b: 0.8980392, a: 1}
 --- !u!1 &6444517547055899417
 GameObject:
   m_ObjectHideFlags: 0
